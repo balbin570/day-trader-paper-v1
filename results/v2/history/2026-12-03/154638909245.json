@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "evaluation_version": 2,
+  "generated_at_utc": "2026-12-03T15:46:38.909245+00:00",
+  "paper_only": true,
+  "orders": false,
+  "signals": [
+    {
+      "ticker": "AAPL",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "MSFT",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "NVDA",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "AMZN",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "META",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "GOOGL",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "TSLA",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "AMD",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "AVGO",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "PLTR",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "SPY",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    },
+    {
+      "ticker": "QQQ",
+      "signal": "INSUFFICIENT_DATA",
+      "session_date": "2026-12-03",
+      "valid_bars": 15
+    }
+  ],
+  "feed_healthy": true
+}
