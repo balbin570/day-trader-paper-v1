@@ -1,58 +1,178 @@
 {
   "schema_version": 2,
   "evaluation_version": 2,
-  "generated_at_utc": "2026-12-17T22:10:33.718737+00:00",
+  "generated_at_utc": "2026-12-18T18:02:30.476183+00:00",
   "paper_only": true,
   "orders": false,
   "signals": [
     {
       "ticker": "AAPL",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 337.260009765625,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:30.664561+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 338.29,
+      "volume_ratio": 0.3,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "MSFT",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 448.2699890136719,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:30.732513+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 450.34,
+      "volume_ratio": 0.62,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "NVDA",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 138.74000549316406,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:30.805867+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 139.66,
+      "volume_ratio": 0.86,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "AMZN",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 265.2850036621094,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:30.884969+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 266.31,
+      "volume_ratio": 0.44,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "META",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 714.4199829101562,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:30.974168+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 715.02,
+      "volume_ratio": 0.9,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "GOOGL",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 282.66558837890625,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:31.060182+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 282.85,
+      "volume_ratio": 1.11,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "TSLA",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 390.3299865722656,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:31.143064+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 393.1,
+      "volume_ratio": 0.15,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "AMD",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 510.6099853515625,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:31.212601+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 514.745,
+      "volume_ratio": 0.27,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "AVGO",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 390.010009765625,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:31.289737+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 393.57,
+      "volume_ratio": 0.89,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "PLTR",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 203.52999877929688,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:31.529042+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 205.31,
+      "volume_ratio": 0.96,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "SPY",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 725.7000122070312,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:31.604960+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 728.23,
+      "volume_ratio": 0.45,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     },
     {
       "ticker": "QQQ",
-      "signal": "MARKET_CLOSED"
+      "signal": "NO_SIGNAL",
+      "last": 674.4046020507812,
+      "strategy_id": "breakout_v2",
+      "observed_at_utc": "2026-12-18T18:02:31.681124+00:00",
+      "available_at_utc": "2026-12-18T18:00:00+00:00",
+      "prior_20_bar_high": 676.84,
+      "volume_ratio": 0.09,
+      "volume_data_valid": true,
+      "session_date": "2026-12-18",
+      "timestamp_utc": "2026-12-18T17:55:00+00:00",
+      "age_minutes": 2.5
     }
   ],
-  "feed_healthy": false
+  "feed_healthy": true
 }
