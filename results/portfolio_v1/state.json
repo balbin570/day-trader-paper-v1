@@ -5,12 +5,7 @@
   "started_at": "2026-11-12T17:01:12.739374+00:00",
   "cash": 10000.0,
   "positions": {},
-  "pending": {
-    "MSFT": {
-      "id": "breakout_v2:MSFT:2026-12-23T19:25:00+00:00",
-      "observed": "2026-12-23T19:31:13.730332+00:00"
-    }
-  },
+  "pending": {},
   "trades": [],
   "seen": [
     "breakout_v2:MSFT:2026-12-23T19:25:00+00:00"
@@ -24,9 +19,14 @@
       "symbol": "MSFT",
       "at": "2026-12-23T19:31:16.848393+00:00",
       "signal_id": "breakout_v2:MSFT:2026-12-23T19:25:00+00:00"
+    },
+    {
+      "kind": "CANCEL",
+      "symbol": "MSFT",
+      "at": "2026-12-23T23:50:05.708007+00:00"
     }
   ],
   "blocked": false,
-  "updated_at": "2026-12-23T19:31:16.848393+00:00",
+  "updated_at": "2026-12-23T23:50:05.708007+00:00",
   "realized_pnl": 0
 }

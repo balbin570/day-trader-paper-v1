@@ -33,7 +33,20 @@
       "timestamp_utc": "2026-12-23T19:25:00+00:00",
       "age_minutes": 1.2,
       "signal_id": "breakout_v2:MSFT:2026-12-23T19:25:00+00:00",
-      "status_120m": "OUTSIDE_SESSION"
+      "status_120m": "OUTSIDE_SESSION",
+      "return_30m_pct": 0.004142,
+      "net_return_30m_pct": -0.195858,
+      "price_30m": 458.9800109863281,
+      "bar_30m_utc": "2026-12-23T20:00:00+00:00",
+      "price_time_30m_utc": "2026-12-23T20:05:00+00:00",
+      "status_30m": "EVALUATED",
+      "round_trip_cost_bps": 20,
+      "return_60m_pct": 0.010652,
+      "net_return_60m_pct": -0.189348,
+      "price_60m": 459.0098876953125,
+      "bar_60m_utc": "2026-12-23T20:30:00+00:00",
+      "price_time_60m_utc": "2026-12-23T20:35:00+00:00",
+      "status_60m": "EVALUATED"
     },
     {
       "ticker": "NVDA",
