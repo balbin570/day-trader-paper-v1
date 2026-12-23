@@ -5,14 +5,28 @@
   "started_at": "2026-11-12T17:01:12.739374+00:00",
   "cash": 10000.0,
   "positions": {},
-  "pending": {},
+  "pending": {
+    "MSFT": {
+      "id": "breakout_v2:MSFT:2026-12-23T19:25:00+00:00",
+      "observed": "2026-12-23T19:31:13.730332+00:00"
+    }
+  },
   "trades": [],
-  "seen": [],
-  "day": "2026-12-22",
+  "seen": [
+    "breakout_v2:MSFT:2026-12-23T19:25:00+00:00"
+  ],
+  "day": "2026-12-23",
   "day_equity": 10000.0,
   "equity": 10000.0,
-  "events": [],
+  "events": [
+    {
+      "kind": "CANDIDATE",
+      "symbol": "MSFT",
+      "at": "2026-12-23T19:31:16.848393+00:00",
+      "signal_id": "breakout_v2:MSFT:2026-12-23T19:25:00+00:00"
+    }
+  ],
   "blocked": false,
-  "updated_at": "2026-12-22T23:59:08.119554+00:00",
+  "updated_at": "2026-12-23T19:31:16.848393+00:00",
   "realized_pnl": 0
 }
