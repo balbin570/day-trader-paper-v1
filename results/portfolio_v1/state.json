@@ -5,13 +5,24 @@
   "started_at": "2026-11-12T17:01:12.739374+00:00",
   "cash": 10000.0,
   "positions": {},
-  "pending": {},
+  "pending": {
+    "NVDA": {
+      "id": "breakout_v2:NVDA:2026-12-31T20:20:00+00:00",
+      "observed": "2026-12-31T20:28:41.167878+00:00"
+    },
+    "PLTR": {
+      "id": "breakout_v2:PLTR:2026-12-31T20:20:00+00:00",
+      "observed": "2026-12-31T20:28:41.694021+00:00"
+    }
+  },
   "trades": [],
   "seen": [
     "breakout_v2:MSFT:2026-12-23T19:25:00+00:00",
-    "breakout_v2:TSLA:2026-12-29T20:35:00+00:00"
+    "breakout_v2:TSLA:2026-12-29T20:35:00+00:00",
+    "breakout_v2:NVDA:2026-12-31T20:20:00+00:00",
+    "breakout_v2:PLTR:2026-12-31T20:20:00+00:00"
   ],
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "day_equity": 10000.0,
   "equity": 10000.0,
   "events": [
@@ -36,9 +47,21 @@
       "kind": "CANCEL",
       "symbol": "TSLA",
       "at": "2026-12-30T01:40:45.986869+00:00"
+    },
+    {
+      "kind": "CANDIDATE",
+      "symbol": "NVDA",
+      "at": "2026-12-31T20:28:43.426611+00:00",
+      "signal_id": "breakout_v2:NVDA:2026-12-31T20:20:00+00:00"
+    },
+    {
+      "kind": "CANDIDATE",
+      "symbol": "PLTR",
+      "at": "2026-12-31T20:28:43.426611+00:00",
+      "signal_id": "breakout_v2:PLTR:2026-12-31T20:20:00+00:00"
     }
   ],
   "blocked": false,
-  "updated_at": "2026-12-31T01:05:42.098538+00:00",
+  "updated_at": "2026-12-31T20:28:43.426611+00:00",
   "realized_pnl": 0
 }
